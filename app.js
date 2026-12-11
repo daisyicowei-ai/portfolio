@@ -53,6 +53,7 @@ const mobileSections = [
   "hinge-feature-design",
   "internet-health-visualisations",
   "personal-social-impact",
+  "zocca-project",
   "hone-personal-project",
   "caps-for-care",
   "contact",
@@ -76,6 +77,7 @@ const canvasSections = [
   { id: "hinge-feature-design", label: "Hinge Feature Design" },
   { id: "internet-health-visualisations", label: "Internet Health Visualisations" },
   { id: "personal-social-impact", label: "Personal & Social Impact" },
+  { id: "zocca-project", label: "ZOCCA" },
   { id: "hone-personal-project", label: "Hone — Personal Project" },
   { id: "caps-for-care", label: "Caps for Care" },
 ];
@@ -162,6 +164,19 @@ const caseStudyRoutes = {
       { id: "outcomes", label: "Outcomes" },
       { id: "reflection", label: "What I learned" },
       { id: "say-hi", label: "Let’s chat" },
+    ],
+  },
+  "#zocca-case-study": {
+    title: "ZOCCA",
+    project: "ZOCCA",
+    navSection: "zocca-project",
+    returnSection: "zocca-project",
+    returnLabel: "Back to canvas",
+    source: "./zocca.html?embedded=1&v=zocca-v1",
+    sections: [
+      { id: "overview", label: "ZOCCA" },
+      { id: "decisions", label: "Key product decisions" },
+      { id: "next", label: "Next" },
     ],
   },
   "#hone-case-study": {
@@ -330,6 +345,8 @@ const projectDescriptions = {
     "An early-career feature design case study. More project details coming soon.",
   "Internet Health Data Visualisations":
     "An interactive D3.js exploration of internet shutdowns in Myanmar and India, combining regional trends with the human impact of blackouts.",
+  ZOCCA:
+    "A bookable, multi-disciplinary creative space for London. Members book what they need (a studio, a music room, a podcast studio) to work alone or collaborate across disciplines.",
   "Hone Personal Project":
     "A passion project I’m designing and building end-to-end, still early stage. A consumer app for habit-building and follow-through, with screens that are still evolving.",
   "Caps for Care":
@@ -737,6 +754,7 @@ document.querySelectorAll("[data-project]").forEach((link) => {
       "J.P. Morgan Chase": "#jpmorgan-case-study",
       "Hinge Feature Design": "#hinge-case-study",
       "VIM: Voices in Maternity": "#vim-case-study",
+      ZOCCA: "#zocca-case-study",
       "Hone Personal Project": "#hone-case-study",
       "Caps for Care": "#caps-for-care-case-study",
       "Quick UX Wins in Fast-Paced Environments": "#quick-ux-case-study",
@@ -763,6 +781,7 @@ document.querySelectorAll("[data-project]").forEach((link) => {
       "Quick UX Wins in Fast-Paced Environments": "quick-ux-wins",
       "Hinge Feature Design": "hinge-feature-design",
       "Internet Health Data Visualisations": "internet-health-visualisations",
+      ZOCCA: "zocca-project",
       "Hone Personal Project": "hone-personal-project",
       "Caps for Care": "caps-for-care",
     };
@@ -784,6 +803,7 @@ document.querySelectorAll("[data-open-project]").forEach((link) => {
       "J.P. Morgan Chase": "#jpmorgan-case-study",
       "Hinge Feature Design": "#hinge-case-study",
       "VIM: Voices in Maternity": "#vim-case-study",
+      ZOCCA: "#zocca-case-study",
       "Hone Personal Project": "#hone-case-study",
       "Caps for Care": "#caps-for-care-case-study",
       "Quick UX Wins in Fast-Paced Environments": "#quick-ux-case-study",
@@ -840,6 +860,7 @@ mobileMenuPanel.addEventListener("click", (event) => {
     "jpmorgan-project": "#jpmorgan-case-study",
     "hinge-feature-design": "#hinge-case-study",
     "vim-project": "#vim-case-study",
+    "zocca-project": "#zocca-case-study",
     "hone-personal-project": "#hone-case-study",
     "caps-for-care": "#caps-for-care-case-study",
     "quick-ux-wins": "#quick-ux-case-study",
