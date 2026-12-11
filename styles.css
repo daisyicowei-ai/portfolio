@@ -698,6 +698,38 @@ a:focus-visible {
   margin-top: 24px;
 }
 
+.link-arrow {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  width: 0.8em;
+  height: 0.8em;
+  vertical-align: middle;
+}
+
+.link-arrow::before,
+.link-arrow::after {
+  position: absolute;
+  content: "";
+}
+
+.link-arrow::before {
+  top: 50%;
+  left: 50%;
+  width: 120%;
+  border-top: 1.5px solid currentColor;
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.link-arrow::after {
+  top: 0;
+  right: 0;
+  width: 60%;
+  height: 60%;
+  border-top: 1.5px solid currentColor;
+  border-right: 1.5px solid currentColor;
+}
+
 .button {
   display: inline-flex;
   min-height: 42px;
@@ -2083,10 +2115,8 @@ a:focus-visible {
     font-size: 9px;
   }
 
-  .mobile-work-links b {
-    color: var(--ink);
+  .mobile-work-links .link-arrow {
     font-size: 15px;
-    font-weight: 400;
   }
 
   .mobile-contact-link {
