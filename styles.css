@@ -663,6 +663,39 @@ a:focus-visible {
   object-position: center 38%;
 }
 
+/* Intro layout: text and buttons on the left, photo aligned on the right */
+.intro-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(170px, 27%, 250px);
+  grid-template-areas:
+    "top top"
+    "title photo"
+    "copy photo"
+    "actions photo"
+    "strip strip";
+  grid-template-rows: auto auto auto 1fr auto;
+  column-gap: 28px;
+}
+
+.intro-card > .intro-card-top { grid-area: top; }
+.intro-card > h1 { grid-area: title; max-width: none; }
+.intro-card > .intro-copy { grid-area: copy; max-width: none; }
+.intro-card > .intro-actions { grid-area: actions; align-self: end; }
+.intro-card > .experience-strip { grid-area: strip; }
+
+.intro-card .intro-photo {
+  grid-area: photo;
+  position: static !important;
+  top: auto !important;
+  right: auto !important;
+  width: 100% !important;
+  height: 0 !important;
+  min-height: calc(100% - 24px);
+  aspect-ratio: auto;
+  margin: 24px 0 0 !important;
+  align-self: stretch;
+}
+
 .typewriter-text,
 .typewriter-reserve {
   grid-area: 1 / 1;
@@ -1906,14 +1939,28 @@ a:focus-visible {
     line-height: 1.08;
   }
 
+  .mobile-website-mode .intro-card {
+    grid-template-columns: minmax(0, 1fr) min(40%, 150px);
+    grid-template-areas:
+      "top top"
+      "title title"
+      "copy photo"
+      "actions actions"
+      "strip strip";
+    grid-template-rows: auto;
+    column-gap: 16px;
+  }
+
+  .mobile-website-mode .intro-card > .intro-copy {
+    align-self: center;
+  }
+
   .mobile-website-mode .intro-card .intro-photo {
-    position: relative !important;
-    top: auto !important;
-    right: auto !important;
-    width: min(42%, 150px) !important;
+    width: 100% !important;
     height: auto !important;
     aspect-ratio: 4 / 5;
-    margin: 10px 0 16px auto;
+    margin: 0 !important;
+    align-self: start;
   }
 
   .mobile-website-mode .intro-copy {
