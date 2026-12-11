@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Fusion: Daisy Owei's product design work on data access, connectivity and governance for J.P. Morgan's data mesh platform."
+    />
+    <meta name="theme-color" content="#f0f6fc" />
+    <title>Fusion: Designing Data Access, Connectivity and Governance — Daisy Owei</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./letplant.css?v=case-study-section-map" />
+    <link rel="stylesheet" href="./jpmorgan.css?v=pastel-blue-v3" />
+    <link rel="stylesheet" href="./fusion.css?v=fusion-v1" />
+    <script src="./fusion.js?v=fusion-v1" defer></script>
+  </head>
+  <body class="case-study-page jpmorgan-case-study fusion-case-study">
+    <header class="case-header">
+      <a class="case-brand" href="./index.html#work" target="_top" aria-label="Daisy Owei portfolio home">
+        <span class="case-brand-mark">do.</span>
+        <span>Daisy Owei <small>Product Designer</small></span>
+      </a>
+      <a class="back-link" href="./index.html#work" target="_top"><span aria-hidden="true">←</span> Back to portfolio</a>
+    </header>
+
+    <div class="case-layout jpm-layout">
+      <main class="case-content">
+        <p class="jpm-kicker">
+          <span>01 / J.P. Morgan · Start here</span>
+          <span>2026 to present</span>
+        </p>
+
+        <section class="fusion-overview" id="overview" aria-labelledby="case-title">
+          <div class="jpm-hero">
+            <div class="jpm-overview-card">
+              <div class="jpm-project-label">
+                <span>J.P. Morgan</span>
+                <span class="jpm-chip">Chief Data and Analytics Office</span>
+              </div>
+              <h1 id="case-title">Fusion</h1>
+              <p class="fusion-title-line">Designing Data Access, Connectivity and Governance</p>
+              <p class="jpm-lede">
+                Fusion is J.P. Morgan’s data mesh platform, where teams across the firm publish,
+                govern and consume data as products.
+              </p>
+              <div class="jpm-confidentiality">
+                <span aria-hidden="true">ⓘ</span>
+                <p>
+                  This work is under NDA, so I can’t share screens of the internal tools. The
+                  diagrams on this page are illustrative.
+                </p>
+              </div>
+            </div>
+
+            <aside class="jpm-role-card" aria-labelledby="role-title">
+              <p class="jpm-card-eyebrow">My role</p>
+              <span class="jpm-card-arrow" aria-hidden="true">↗</span>
+              <h2 id="role-title">Product Designer<br />CDAO</h2>
+              <p>
+                I design how data is registered, connected, accessed and governed: from the moment a
+                producer registers a dataset to the moment a consumer can use it.
+              </p>
+              <div class="jpm-tags" aria-label="Areas of work">
+                <span>Connectivity</span><span>Access</span><span>Governance</span>
+              </div>
+            </aside>
+          </div>
+
+          <figure class="fusion-figure">
+            <img src="./public/assets/fusion-overview.svg" alt="Illustrative diagram: producers register data into Fusion, where it is connected, accessed and governed before reaching consumers" />
+          </figure>
+        </section>
+
+        <section class="jpm-approach-section fusion-section" id="connectivity" aria-labelledby="connectivity-title">
+          <div class="fusion-section-head">
+            <p class="jpm-card-eyebrow">01 / Connectivity</p>
+            <span class="fusion-status">Shipped</span>
+          </div>
+          <h2 id="connectivity-title">Data services</h2>
+
+          <figure class="fusion-figure">
+            <img src="./public/assets/fusion-connectivity.svg" alt="Illustrative diagram: before, data service details were entered in every distribution form; after, one standalone data service links to many distributions" loading="lazy" />
+          </figure>
+
+          <div class="jpm-two-up fusion-two-up">
+            <article class="fusion-panel">
+              <h3>The problem</h3>
+              <p>
+                Every distribution of a dataset needs to know where its data lives: a data service
+                such as AWS S3, Databricks or Snowflake. Data producers had to register that data
+                service inside the distribution form, every single time.
+              </p>
+              <p>
+                The form was long, the same services were entered again and again, and connecting
+                a dataset to its data was slow and error-prone.
+              </p>
+            </article>
+            <article class="fusion-panel">
+              <h3>The solution</h3>
+              <p>
+                I redesigned data services as their own standalone object. Producers register a data
+                service once, then link it to as many distributions as they need.
+              </p>
+              <p>
+                The distribution form becomes much shorter, and connecting a dataset to its data
+                becomes a matter of selecting an existing service instead of re-entering it.
+              </p>
+            </article>
+          </div>
+
+          <h3 class="fusion-subheading">Key decisions</h3>
+          <div class="jpm-approach-grid fusion-decisions">
+            <article>
+              <span>01</span>
+              <h3>Separate the object, not just the form.</h3>
+              <p>Making data services standalone and reusable created a cleaner model for the whole platform, not only a shorter form.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Design for scale.</h3>
+              <p>The pattern had to work whether a producer had one distribution or hundreds, and across every type of data service.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Reuse over re-entry.</h3>
+              <p>A search-first pattern surfaces existing data services before offering to create a new one, reducing duplicates.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>One linking pattern.</h3>
+              <p>This built on a linking pattern I identified across connectivity, governance and metadata, so linking a data service works the same way as linking other objects on the platform.</p>
+            </article>
+          </div>
+
+          <h3 class="fusion-subheading">Impact</h3>
+          <div class="jpm-outcomes-grid fusion-impact">
+            <article><strong>2 clicks or fewer</strong><p>Linking a data service to a distribution went from filling in 7 to 10 fields in every form to 2 clicks or fewer: search, then link.</p></article>
+            <article><strong>Shipped</strong><p>Data services are live as their own standalone object.</p></article>
+            <article><strong>Faster registration</strong><p>Faster registration of distributions.</p></article>
+            <article><strong>Fewer duplicates</strong><p>Fewer duplicated data services.</p></article>
+            <article><strong>Quicker to connect</strong><p>A quicker path from dataset to connected data.</p></article>
+          </div>
+        </section>
+
+        <section class="jpm-approach-section fusion-section" id="access" aria-labelledby="access-title">
+          <p class="jpm-card-eyebrow">02 / Access</p>
+          <h2 id="access-title">Entitlements and data sharing</h2>
+
+          <figure class="fusion-figure">
+            <img src="./public/assets/fusion-access.svg" alt="Illustrative diagram: an entitlements layer around a dataset for Data Owners, Producers and Consumers, and data shared securely from one account to another" loading="lazy" />
+          </figure>
+
+          <ul class="fusion-list">
+            <li>Defining the entitlements and access model that controls who can see and consume each dataset, balancing governance controls with self-service for Data Owners, Producers and Consumers.</li>
+            <li>Designing for Cross Account Data Sharing (CADS): how data is shared and accessed securely across accounts.</li>
+            <li>Redesigned the data registration experience to make registering data faster and clearer.</li>
+          </ul>
+        </section>
+
+        <section class="jpm-approach-section fusion-section" id="governance" aria-labelledby="governance-title">
+          <p class="jpm-card-eyebrow">03 / Governance</p>
+          <h2 id="governance-title">Data model ontology</h2>
+
+          <figure class="fusion-figure">
+            <img src="./public/assets/fusion-governance.svg" alt="Illustrative diagram: a logical model of classes and attributes, a physical model of tables and columns, and a list of ingestions with one marked as failed" loading="lazy" />
+          </figure>
+
+          <div class="jpm-two-up fusion-two-up">
+            <article class="fusion-panel">
+              <h3>The problem</h3>
+              <p>
+                Data architects, information architects and data modellers had no clear way to find,
+                understand and manage data models on the platform.
+              </p>
+            </article>
+            <article class="fusion-panel">
+              <h3>What I designed</h3>
+              <p>An end-to-end workflow that lets them:</p>
+              <ul class="fusion-list">
+                <li>Search for and find data models</li>
+                <li>Track ingestions into the system and see clearly when one has failed</li>
+                <li>Visualise data models, including classes and attributes for logical models and tables and columns for physical models</li>
+                <li>View classifications</li>
+                <li>Discover models in the data catalog (marketplace) and manage them on the platform’s management side</li>
+              </ul>
+            </article>
+          </div>
+
+          <p class="jpm-design-note">I built prototypes of both the current state and a future UI to align stakeholders on direction.</p>
+        </section>
+
+        <footer class="case-footer">
+          <span>Thanks for reading.</span>
+          <a href="./index.html#work" target="_top">Back to selected work <span aria-hidden="true">↗</span></a>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,104 @@
+.fusion-overview {
+  scroll-margin-top: 28px;
+}
+
+.fusion-title-line {
+  max-width: 560px;
+  margin: 0 0 14px;
+  color: var(--case-green-dark);
+  font-size: clamp(16px, 2.2vw, 19px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+
+.fusion-figure {
+  margin: 16px 0 0;
+  padding: 10px;
+  border: 1px solid var(--case-line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.fusion-overview > .fusion-figure {
+  margin-top: 0;
+}
+
+.fusion-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 7px;
+}
+
+.fusion-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fusion-section-head .jpm-card-eyebrow {
+  margin-bottom: 12px;
+}
+
+.fusion-status {
+  margin-bottom: 12px;
+  padding: 4px 10px;
+  border: 1px solid #b7cde3;
+  border-radius: 999px;
+  background: var(--case-mint);
+  color: var(--case-green-dark);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.fusion-section .fusion-two-up {
+  margin-top: 16px;
+}
+
+.fusion-panel {
+  padding: 18px;
+  border: 1px solid var(--case-line);
+  border-radius: 8px;
+  background: #fafcfe;
+}
+
+.fusion-panel h3,
+.fusion-subheading {
+  margin: 0;
+  color: var(--case-ink);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.fusion-subheading {
+  margin-top: 26px;
+}
+
+.fusion-panel p {
+  margin: 10px 0 0;
+  color: var(--case-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.fusion-list {
+  display: grid;
+  gap: 9px;
+  margin: 16px 0 0;
+  padding-left: 18px;
+  color: var(--case-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.fusion-panel .fusion-list {
+  margin-top: 10px;
+}
+
+.fusion-section .jpm-design-note {
+  font-size: 13px !important;
+  line-height: 1.6;
+}

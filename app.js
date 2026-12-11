@@ -44,8 +44,9 @@ const mobileSections = [
   "about",
   "process",
   "work",
-  "letplant-project",
+  "fusion-project",
   "jpmorgan-project",
+  "letplant-project",
   "vim-project",
   "bonus-projects",
   "quick-ux-wins",
@@ -53,6 +54,7 @@ const mobileSections = [
   "hinge-feature-design",
   "internet-health-visualisations",
   "personal-social-impact",
+  "zocca-project",
   "hone-personal-project",
   "caps-for-care",
   "contact",
@@ -61,8 +63,9 @@ const mobileSections = [
 const canvasMapSections = [
   { id: "about", label: "About" },
   { id: "process", label: "Process" },
-  { id: "letplant-project", label: "LetPlant", group: "selected-work" },
+  { id: "fusion-project", label: "Fusion", group: "selected-work" },
   { id: "jpmorgan-project", label: "J.P. Morgan", group: "selected-work" },
+  { id: "letplant-project", label: "LetPlant", group: "selected-work" },
   { id: "vim-project", label: "VIM", group: "selected-work" },
 ];
 
@@ -76,6 +79,7 @@ const canvasSections = [
   { id: "hinge-feature-design", label: "Hinge Feature Design" },
   { id: "internet-health-visualisations", label: "Internet Health Visualisations" },
   { id: "personal-social-impact", label: "Personal & Social Impact" },
+  { id: "zocca-project", label: "ZOCCA" },
   { id: "hone-personal-project", label: "Hone — Personal Project" },
   { id: "caps-for-care", label: "Caps for Care" },
 ];
@@ -114,6 +118,20 @@ const caseStudyRoutes = {
       { id: "path", label: "My path to product design" },
       { id: "more-about-me", label: "A little more me" },
       { id: "say-hi", label: "Say hi" },
+    ],
+  },
+  "#fusion-case-study": {
+    title: "Fusion",
+    project: "Fusion",
+    navSection: "fusion-project",
+    returnSection: "fusion-project",
+    returnLabel: "Back to canvas",
+    source: "./fusion.html?embedded=1&v=fusion-v1",
+    sections: [
+      { id: "overview", label: "Fusion" },
+      { id: "connectivity", label: "Connectivity" },
+      { id: "access", label: "Access" },
+      { id: "governance", label: "Governance" },
     ],
   },
   "#letplant-case-study": {
@@ -162,6 +180,19 @@ const caseStudyRoutes = {
       { id: "outcomes", label: "Outcomes" },
       { id: "reflection", label: "What I learned" },
       { id: "say-hi", label: "Let’s chat" },
+    ],
+  },
+  "#zocca-case-study": {
+    title: "ZOCCA",
+    project: "ZOCCA",
+    navSection: "zocca-project",
+    returnSection: "zocca-project",
+    returnLabel: "Back to canvas",
+    source: "./zocca.html?embedded=1&v=zocca-v1",
+    sections: [
+      { id: "overview", label: "ZOCCA" },
+      { id: "decisions", label: "Key product decisions" },
+      { id: "next", label: "Next" },
     ],
   },
   "#hone-case-study": {
@@ -318,6 +349,8 @@ window.addEventListener("message", (event) => {
 });
 
 const projectDescriptions = {
+  Fusion:
+    "Designing how data is registered, connected, accessed and governed on Fusion, J.P. Morgan’s data mesh platform.",
   "LetPlant Redesign":
     "A visual redesign of an AI-powered plant-care app used by more than 14,000 people. The work focused on making important care tools easier to find and creating a calmer, more welcoming experience.",
   "J.P. Morgan Chase":
@@ -330,6 +363,8 @@ const projectDescriptions = {
     "An early-career feature design case study. More project details coming soon.",
   "Internet Health Data Visualisations":
     "An interactive D3.js exploration of internet shutdowns in Myanmar and India, combining regional trends with the human impact of blackouts.",
+  ZOCCA:
+    "A bookable, multi-disciplinary creative space for London. Members book what they need (a studio, a music room, a podcast studio) to work alone or collaborate across disciplines.",
   "Hone Personal Project":
     "A passion project I’m designing and building end-to-end, still early stage. A consumer app for habit-building and follow-through, with screens that are still evolving.",
   "Caps for Care":
@@ -733,10 +768,12 @@ document.querySelectorAll("[data-section]").forEach((link) => {
 document.querySelectorAll("[data-project]").forEach((link) => {
   link.addEventListener("click", (event) => {
     const projectRoutes = {
+      Fusion: "#fusion-case-study",
       "LetPlant Redesign": "#letplant-case-study",
       "J.P. Morgan Chase": "#jpmorgan-case-study",
       "Hinge Feature Design": "#hinge-case-study",
       "VIM: Voices in Maternity": "#vim-case-study",
+      ZOCCA: "#zocca-case-study",
       "Hone Personal Project": "#hone-case-study",
       "Caps for Care": "#caps-for-care-case-study",
       "Quick UX Wins in Fast-Paced Environments": "#quick-ux-case-study",
@@ -757,12 +794,14 @@ document.querySelectorAll("[data-project]").forEach((link) => {
     if (caseStudyRoutes[window.location.hash]) window.location.hash = "work";
     event.preventDefault();
     const projectSections = {
+      Fusion: "fusion-project",
       "LetPlant Redesign": "letplant-project",
       "J.P. Morgan Chase": "jpmorgan-project",
       "VIM: Voices in Maternity": "vim-project",
       "Quick UX Wins in Fast-Paced Environments": "quick-ux-wins",
       "Hinge Feature Design": "hinge-feature-design",
       "Internet Health Data Visualisations": "internet-health-visualisations",
+      ZOCCA: "zocca-project",
       "Hone Personal Project": "hone-personal-project",
       "Caps for Care": "caps-for-care",
     };
@@ -780,10 +819,12 @@ document.querySelectorAll("[data-open-project]").forEach((link) => {
   link.addEventListener("click", (event) => {
     event.preventDefault();
     const projectRoutes = {
+      Fusion: "#fusion-case-study",
       "LetPlant Redesign": "#letplant-case-study",
       "J.P. Morgan Chase": "#jpmorgan-case-study",
       "Hinge Feature Design": "#hinge-case-study",
       "VIM: Voices in Maternity": "#vim-case-study",
+      ZOCCA: "#zocca-case-study",
       "Hone Personal Project": "#hone-case-study",
       "Caps for Care": "#caps-for-care-case-study",
       "Quick UX Wins in Fast-Paced Environments": "#quick-ux-case-study",
@@ -836,10 +877,12 @@ mobileMenuPanel.addEventListener("click", (event) => {
   setMobileMenuOpen(false);
 
   const projectRoutes = {
+    "fusion-project": "#fusion-case-study",
     "letplant-project": "#letplant-case-study",
     "jpmorgan-project": "#jpmorgan-case-study",
     "hinge-feature-design": "#hinge-case-study",
     "vim-project": "#vim-case-study",
+    "zocca-project": "#zocca-case-study",
     "hone-personal-project": "#hone-case-study",
     "caps-for-care": "#caps-for-care-case-study",
     "quick-ux-wins": "#quick-ux-case-study",

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="t"><title id="t">Diagram of an entitlements layer around a dataset, with data owners, producers and consumers, and data shared securely across accounts</title>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#c9d8ea"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#648db7"/></marker></defs>
+<rect width="1200" height="620" fill="#eef4fb"/><rect width="1200" height="620" fill="url(#dots)"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif">
+<g font-size="15" font-weight="700" letter-spacing="1.5" fill="#45698f"><text x="70" y="78">ENTITLEMENTS</text><text x="720" y="78">CROSS ACCOUNT DATA SHARING</text></g>
+<circle cx="330" cy="330" r="190" fill="none" stroke="#c9d8ea" stroke-width="2" stroke-dasharray="6 8"/>
+<circle cx="330" cy="330" r="120" fill="#e8f1fa" stroke="#648db7" stroke-width="3"/>
+<rect x="270" y="285" width="120" height="96" rx="16" fill="#45698f"/>
+<path d="M310 300 v-14 a20 20 0 0 1 40 0 v14" fill="none" stroke="#45698f" stroke-width="7"/>
+<text x="330" y="342" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">Dataset</text>
+<g font-size="15" font-weight="600" fill="#2e3948" text-anchor="middle">
+<rect x="250" y="112" width="160" height="48" rx="24" fill="#fff" stroke="#c9d8ea" stroke-width="2"/><text x="330" y="142">Data Owner</text>
+<rect x="70" y="440" width="160" height="48" rx="24" fill="#fff" stroke="#c9d8ea" stroke-width="2"/><text x="150" y="470">Producer</text>
+<rect x="430" y="440" width="160" height="48" rx="24" fill="#fff" stroke="#c9d8ea" stroke-width="2"/><text x="510" y="470">Consumer</text>
+</g>
+<g fill="#648db7"><circle cx="330" cy="210" r="7"/><circle cx="226" cy="390" r="7"/><circle cx="434" cy="390" r="7"/></g>
+<line x1="660" y1="60" x2="660" y2="570" stroke="#c9d8ea" stroke-width="2" stroke-dasharray="6 8"/>
+<g><rect x="720" y="180" width="180" height="260" rx="20" fill="#fff" stroke="#c9d8ea" stroke-width="2"/><rect x="960" y="180" width="180" height="260" rx="20" fill="#fff" stroke="#c9d8ea" stroke-width="2"/></g>
+<g font-size="16" font-weight="700" fill="#2e3948" text-anchor="middle"><text x="810" y="222">Account A</text><text x="1050" y="222">Account B</text></g>
+<g fill="#d9e5f2"><rect x="750" y="248" width="120" height="40" rx="10"/><rect x="750" y="300" width="120" height="40" rx="10"/><rect x="750" y="352" width="120" height="40" rx="10"/>
+<rect x="990" y="248" width="120" height="40" rx="10"/><rect x="990" y="300" width="120" height="40" rx="10" fill="#e8f1fa" stroke="#648db7" stroke-width="2" stroke-dasharray="5 5"/></g>
+<path d="M872 320 L986 320" fill="none" stroke="#648db7" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<circle cx="930" cy="320" r="20" fill="#45698f"/>
+<path d="M923 318 v-5 a7 7 0 0 1 14 0 v5" fill="none" stroke="#fff" stroke-width="3"/><rect x="919" y="317" width="22" height="16" rx="3" fill="#fff"/>
+</g></svg>
