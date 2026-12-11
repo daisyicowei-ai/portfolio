@@ -15,8 +15,8 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=link-arrows-v1" />
-    <script src="./app.js?v=zocca-v1" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=fusion-v1" />
+    <script src="./app.js?v=fusion-v1" defer></script>
   </head>
   <body class="right-sidebar-collapsed">
     <div class="app-shell">
@@ -45,16 +45,20 @@
 
         <nav class="case-nav" aria-label="Case studies">
           <p class="side-label">Case studies</p>
-          <a href="#letplant-case-study" data-project="LetPlant Redesign">
+          <a href="#fusion-case-study" data-project="Fusion">
             <span class="case-number">01</span>
-            <span><strong>LetPlant Redesign</strong><small>Visual redesign · 2026</small></span>
+            <span><strong>Fusion</strong><small>J.P. Morgan · Data platform</small></span>
           </a>
           <a href="#jpmorgan-case-study" data-project="J.P. Morgan Chase">
             <span class="case-number">02</span>
             <span><strong>J.P. Morgan Chase</strong><small>Enterprise UX</small></span>
           </a>
-          <a href="#vim-case-study" data-project="VIM: Voices in Maternity">
+          <a href="#letplant-case-study" data-project="LetPlant Redesign">
             <span class="case-number">03</span>
+            <span><strong>LetPlant Redesign</strong><small>Visual redesign · 2026</small></span>
+          </a>
+          <a href="#vim-case-study" data-project="VIM: Voices in Maternity">
+            <span class="case-number">04</span>
             <span><strong>VIM: Voices in Maternity</strong><small>Final Year Capstone</small></span>
           </a>
         </nav>
@@ -111,9 +115,9 @@
                 <div class="intro-card-top">
                   <p class="eyebrow">Daisy Owei / Product Designer</p>
                 </div>
-                <h1 id="intro-title" aria-label="Hi I'm Daisy, I use design to solve complex problems.">
-                  <span class="typewriter-text" aria-hidden="true">Hi I'm Daisy, I use design to solve complex problems.</span>
-                  <span class="typewriter-reserve" aria-hidden="true">Hi I'm Daisy, I use design to solve complex problems.</span>
+                <h1 id="intro-title" aria-label="Hi, I'm Daisy. I turn complex systems into products people can use, from data platforms at J.P. Morgan to apps I've built myself.">
+                  <span class="typewriter-text" aria-hidden="true">Hi, I'm Daisy. I turn complex systems into products people can use, from data platforms at J.P. Morgan to apps I've built myself.</span>
+                  <span class="typewriter-reserve" aria-hidden="true">Hi, I'm Daisy. I turn complex systems into products people can use, from data platforms at J.P. Morgan to apps I've built myself.</span>
                 </h1>
                 <img class="intro-photo" src="./public/assets/daisy-profile.jpeg" alt="Daisy smiling outside" />
                 <p class="intro-copy">
@@ -152,15 +156,15 @@
             </div>
 
             <section class="project-grid" id="work" aria-label="Selected work">
-              <article class="project-card canvas-card" id="letplant-project">
-                <a class="project-image-link" href="#letplant-case-study" aria-label="Open LetPlant Redesign case study">
-                  <img class="project-image" src="./public/assets/cover-letplant.png" alt="LetPlant plant-care app displayed on a phone" loading="lazy" />
+              <article class="project-card canvas-card" id="fusion-project">
+                <a class="project-image-link" href="#fusion-case-study" data-open-project="Fusion" aria-label="Open Fusion case study">
+                  <img class="project-image project-image-diagram" src="./public/assets/fusion-overview.svg" alt="Illustrative diagram of data moving from producers through Fusion to consumers" loading="lazy" />
                 </a>
                 <div class="project-card-body">
-                  <div class="project-meta"><span>01 / Visual redesign</span><span class="project-chip">2026 · Ongoing</span></div>
-                  <h2>LetPlant Redesign</h2>
-                  <p>Led the visual redesign of an AI plant-care app with 14,000+ users across iOS and Android — bringing key features forward and making everyday care easier to navigate.</p>
-                  <div class="project-footer"><small>iOS live · Android rolling out</small><a href="#letplant-case-study">View case study <span class="link-arrow" aria-hidden="true"></span></a></div>
+                  <div class="project-meta"><span>01 / Data platform</span><span class="project-chip">J.P. Morgan · CDAO</span></div>
+                  <h2><a href="#fusion-case-study" data-open-project="Fusion">Fusion: Designing Data Access, Connectivity and Governance</a></h2>
+                  <p>Designing how data is registered, connected, accessed and governed on J.P. Morgan’s data mesh platform.</p>
+                  <div class="project-footer"><small>2026 to present</small><a href="#fusion-case-study" data-open-project="Fusion">View case study <span class="link-arrow" aria-hidden="true"></span></a></div>
                 </div>
               </article>
 
@@ -176,12 +180,24 @@
                 </div>
               </article>
 
+              <article class="project-card canvas-card" id="letplant-project">
+                <a class="project-image-link" href="#letplant-case-study" aria-label="Open LetPlant Redesign case study">
+                  <img class="project-image" src="./public/assets/cover-letplant.png" alt="LetPlant plant-care app displayed on a phone" loading="lazy" />
+                </a>
+                <div class="project-card-body">
+                  <div class="project-meta"><span>03 / Visual redesign</span><span class="project-chip">2026 · Ongoing</span></div>
+                  <h2>LetPlant Redesign</h2>
+                  <p>Led the visual redesign of an AI plant-care app with 14,000+ users across iOS and Android — bringing key features forward and making everyday care easier to navigate.</p>
+                  <div class="project-footer"><small>iOS live · Android rolling out</small><a href="#letplant-case-study">View case study <span class="link-arrow" aria-hidden="true"></span></a></div>
+                </div>
+              </article>
+
               <article class="project-card canvas-card" id="vim-project">
                 <a class="project-image-link" href="#vim-case-study" data-open-project="VIM: Voices in Maternity" aria-label="Open VIM: Voices in Maternity case study">
                   <img class="project-image" src="./public/assets/cover-vim.jpg" alt="VIM maternity equity project displayed on a laptop" loading="lazy" />
                 </a>
                 <div class="project-card-body">
-                  <div class="project-meta"><span>03 / Equity design</span><span class="project-chip">Final Year Capstone</span></div>
+                  <div class="project-meta"><span>04 / Equity design</span><span class="project-chip">Final Year Capstone</span></div>
                   <h2>VIM: Voices in Maternity</h2>
                   <p>Designing for equity in maternal healthcare. Final Year Capstone.</p>
                   <div class="project-footer"><small>Healthcare · Social impact</small><a href="#vim-case-study" data-open-project="VIM: Voices in Maternity">View case study <span class="link-arrow" aria-hidden="true"></span></a></div>
@@ -339,15 +355,16 @@
             </div>
             <div class="mobile-work-links">
               <p class="mobile-menu-eyebrow">Straight to the work</p>
-              <a href="#letplant-project" data-mobile-section="letplant-project"><span>01</span><span><strong>LetPlant Redesign</strong><small>Visual redesign · 2026</small></span><span class="link-arrow" aria-hidden="true"></span></a>
+              <a href="#fusion-case-study" data-mobile-section="fusion-project"><span>01</span><span><strong>Fusion</strong><small>J.P. Morgan · Data platform</small></span><span class="link-arrow" aria-hidden="true"></span></a>
               <a href="#jpmorgan-case-study" data-mobile-section="jpmorgan-project"><span>02</span><span><strong>J.P. Morgan Chase</strong><small>Enterprise UX</small></span><span class="link-arrow" aria-hidden="true"></span></a>
-              <a href="#vim-case-study" data-mobile-section="vim-project"><span>03</span><span><strong>VIM: Voices in Maternity</strong><small>Final Year Capstone</small></span><span class="link-arrow" aria-hidden="true"></span></a>
-              <a href="#quick-ux-case-study" data-mobile-section="quick-ux-wins"><span>04</span><span><strong>Quick UX Wins</strong><small>Bonus project</small></span><span class="link-arrow" aria-hidden="true"></span></a>
-              <a href="#hinge-case-study" data-mobile-section="hinge-feature-design"><span>05</span><span><strong>Hinge Feature Design</strong><small>Early career case study</small></span><span class="link-arrow" aria-hidden="true"></span></a>
-              <a href="#internet-health-case-study" data-mobile-section="internet-health-visualisations"><span>06</span><span><strong>Internet Health Data Visualisations</strong><small>Early career case study</small></span><span class="link-arrow" aria-hidden="true"></span></a>
-              <a href="#zocca-case-study" data-mobile-section="zocca-project"><span>07</span><span><strong>ZOCCA</strong><small>Founder · 2026</small></span><span class="link-arrow" aria-hidden="true"></span></a>
-              <a href="#hone-case-study" data-mobile-section="hone-personal-project"><span>08</span><span><strong>Hone — Personal Project</strong><small>Personal project</small></span><span class="link-arrow" aria-hidden="true"></span></a>
-              <a href="#caps-for-care-case-study" data-mobile-section="caps-for-care"><span>09</span><span><strong>Caps for Care</strong><small>Personal and social impact</small></span><span class="link-arrow" aria-hidden="true"></span></a>
+              <a href="#letplant-project" data-mobile-section="letplant-project"><span>03</span><span><strong>LetPlant Redesign</strong><small>Visual redesign · 2026</small></span><span class="link-arrow" aria-hidden="true"></span></a>
+              <a href="#vim-case-study" data-mobile-section="vim-project"><span>04</span><span><strong>VIM: Voices in Maternity</strong><small>Final Year Capstone</small></span><span class="link-arrow" aria-hidden="true"></span></a>
+              <a href="#quick-ux-case-study" data-mobile-section="quick-ux-wins"><span>05</span><span><strong>Quick UX Wins</strong><small>Bonus project</small></span><span class="link-arrow" aria-hidden="true"></span></a>
+              <a href="#hinge-case-study" data-mobile-section="hinge-feature-design"><span>06</span><span><strong>Hinge Feature Design</strong><small>Early career case study</small></span><span class="link-arrow" aria-hidden="true"></span></a>
+              <a href="#internet-health-case-study" data-mobile-section="internet-health-visualisations"><span>07</span><span><strong>Internet Health Data Visualisations</strong><small>Early career case study</small></span><span class="link-arrow" aria-hidden="true"></span></a>
+              <a href="#zocca-case-study" data-mobile-section="zocca-project"><span>08</span><span><strong>ZOCCA</strong><small>Founder · 2026</small></span><span class="link-arrow" aria-hidden="true"></span></a>
+              <a href="#hone-case-study" data-mobile-section="hone-personal-project"><span>09</span><span><strong>Hone — Personal Project</strong><small>Personal project</small></span><span class="link-arrow" aria-hidden="true"></span></a>
+              <a href="#caps-for-care-case-study" data-mobile-section="caps-for-care"><span>10</span><span><strong>Caps for Care</strong><small>Personal and social impact</small></span><span class="link-arrow" aria-hidden="true"></span></a>
             </div>
             <a class="mobile-contact-link" href="mailto:hello@daisyowei.com">Say hello <span aria-hidden="true">↗</span></a>
           </div>

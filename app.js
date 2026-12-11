@@ -44,8 +44,9 @@ const mobileSections = [
   "about",
   "process",
   "work",
-  "letplant-project",
+  "fusion-project",
   "jpmorgan-project",
+  "letplant-project",
   "vim-project",
   "bonus-projects",
   "quick-ux-wins",
@@ -62,8 +63,9 @@ const mobileSections = [
 const canvasMapSections = [
   { id: "about", label: "About" },
   { id: "process", label: "Process" },
-  { id: "letplant-project", label: "LetPlant", group: "selected-work" },
+  { id: "fusion-project", label: "Fusion", group: "selected-work" },
   { id: "jpmorgan-project", label: "J.P. Morgan", group: "selected-work" },
+  { id: "letplant-project", label: "LetPlant", group: "selected-work" },
   { id: "vim-project", label: "VIM", group: "selected-work" },
 ];
 
@@ -116,6 +118,20 @@ const caseStudyRoutes = {
       { id: "path", label: "My path to product design" },
       { id: "more-about-me", label: "A little more me" },
       { id: "say-hi", label: "Say hi" },
+    ],
+  },
+  "#fusion-case-study": {
+    title: "Fusion",
+    project: "Fusion",
+    navSection: "fusion-project",
+    returnSection: "fusion-project",
+    returnLabel: "Back to canvas",
+    source: "./fusion.html?embedded=1&v=fusion-v1",
+    sections: [
+      { id: "overview", label: "Fusion" },
+      { id: "connectivity", label: "Connectivity" },
+      { id: "access", label: "Access" },
+      { id: "governance", label: "Governance" },
     ],
   },
   "#letplant-case-study": {
@@ -333,6 +349,8 @@ window.addEventListener("message", (event) => {
 });
 
 const projectDescriptions = {
+  Fusion:
+    "Designing how data is registered, connected, accessed and governed on Fusion, J.P. Morgan’s data mesh platform.",
   "LetPlant Redesign":
     "A visual redesign of an AI-powered plant-care app used by more than 14,000 people. The work focused on making important care tools easier to find and creating a calmer, more welcoming experience.",
   "J.P. Morgan Chase":
@@ -750,6 +768,7 @@ document.querySelectorAll("[data-section]").forEach((link) => {
 document.querySelectorAll("[data-project]").forEach((link) => {
   link.addEventListener("click", (event) => {
     const projectRoutes = {
+      Fusion: "#fusion-case-study",
       "LetPlant Redesign": "#letplant-case-study",
       "J.P. Morgan Chase": "#jpmorgan-case-study",
       "Hinge Feature Design": "#hinge-case-study",
@@ -775,6 +794,7 @@ document.querySelectorAll("[data-project]").forEach((link) => {
     if (caseStudyRoutes[window.location.hash]) window.location.hash = "work";
     event.preventDefault();
     const projectSections = {
+      Fusion: "fusion-project",
       "LetPlant Redesign": "letplant-project",
       "J.P. Morgan Chase": "jpmorgan-project",
       "VIM: Voices in Maternity": "vim-project",
@@ -799,6 +819,7 @@ document.querySelectorAll("[data-open-project]").forEach((link) => {
   link.addEventListener("click", (event) => {
     event.preventDefault();
     const projectRoutes = {
+      Fusion: "#fusion-case-study",
       "LetPlant Redesign": "#letplant-case-study",
       "J.P. Morgan Chase": "#jpmorgan-case-study",
       "Hinge Feature Design": "#hinge-case-study",
@@ -856,6 +877,7 @@ mobileMenuPanel.addEventListener("click", (event) => {
   setMobileMenuOpen(false);
 
   const projectRoutes = {
+    "fusion-project": "#fusion-case-study",
     "letplant-project": "#letplant-case-study",
     "jpmorgan-project": "#jpmorgan-case-study",
     "hinge-feature-design": "#hinge-case-study",

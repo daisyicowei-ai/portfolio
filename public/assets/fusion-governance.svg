@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="t"><title id="t">Diagram of logical and physical data models, with ingestion statuses and one failed ingestion highlighted</title>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#c9d8ea"/></pattern></defs>
+<rect width="1200" height="620" fill="#eef4fb"/><rect width="1200" height="620" fill="url(#dots)"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif">
+<g font-size="15" font-weight="700" letter-spacing="1.5" fill="#45698f"><text x="70" y="78">LOGICAL MODEL</text><text x="430" y="78">PHYSICAL MODEL</text><text x="830" y="78">INGESTIONS</text></g>
+<g fill="none" stroke="#648db7" stroke-width="2.5"><path d="M110 170 V430 M110 230 H140 M110 300 H140 M110 370 H140 M110 430 H140"/>
+<path d="M470 170 V430 M470 230 H500 M470 300 H500 M470 370 H500 M470 430 H500"/></g>
+<rect x="70" y="112" width="270" height="58" rx="14" fill="#45698f"/><text x="96" y="148" font-size="17" font-weight="700" fill="#fff">Class</text>
+<rect x="430" y="112" width="270" height="58" rx="14" fill="#45698f"/><text x="456" y="148" font-size="17" font-weight="700" fill="#fff">Table</text>
+<g fill="#fff" stroke="#c9d8ea" stroke-width="2"><rect x="140" y="208" width="200" height="44" rx="10"/><rect x="140" y="278" width="200" height="44" rx="10"/><rect x="140" y="348" width="200" height="44" rx="10"/><rect x="140" y="408" width="200" height="44" rx="10"/>
+<rect x="500" y="208" width="200" height="44" rx="10"/><rect x="500" y="278" width="200" height="44" rx="10"/><rect x="500" y="348" width="200" height="44" rx="10"/><rect x="500" y="408" width="200" height="44" rx="10"/></g>
+<g font-size="14" font-weight="600" fill="#2e3948"><text x="158" y="236">Attribute</text><text x="158" y="306">Attribute</text><text x="158" y="376">Attribute</text><text x="158" y="436">Attribute</text>
+<text x="518" y="236">Column</text><text x="518" y="306">Column</text><text x="518" y="376">Column</text><text x="518" y="436">Column</text></g>
+<g fill="#dfe8f3"><rect x="262" y="224" width="58" height="12" rx="6"/><rect x="262" y="294" width="58" height="12" rx="6"/><rect x="262" y="364" width="58" height="12" rx="6"/><rect x="262" y="424" width="58" height="12" rx="6"/>
+<rect x="622" y="224" width="58" height="12" rx="6"/><rect x="622" y="294" width="58" height="12" rx="6"/><rect x="622" y="364" width="58" height="12" rx="6"/><rect x="622" y="424" width="58" height="12" rx="6"/></g>
+<path d="M340 141 H430" stroke="#648db7" stroke-width="2.5" stroke-dasharray="4 7" stroke-linecap="round"/>
+<line x1="770" y1="60" x2="770" y2="570" stroke="#c9d8ea" stroke-width="2" stroke-dasharray="6 8"/>
+<line x1="852" y1="140" x2="852" y2="470" stroke="#c9d8ea" stroke-width="3"/>
+<g fill="#fff" stroke="#c9d8ea" stroke-width="2"><rect x="880" y="112" width="250" height="56" rx="12"/><rect x="880" y="192" width="250" height="56" rx="12"/><rect x="880" y="352" width="250" height="56" rx="12"/><rect x="880" y="432" width="250" height="56" rx="12"/></g>
+<rect x="880" y="272" width="250" height="56" rx="12" fill="#fbecea" stroke="#d98b7e" stroke-width="2.5"/>
+<g fill="#648db7"><circle cx="852" cy="140" r="10"/><circle cx="852" cy="220" r="10"/><circle cx="852" cy="380" r="10"/><circle cx="852" cy="460" r="10"/></g>
+<circle cx="852" cy="300" r="12" fill="#c8604f"/><path d="M846 294 L858 306 M858 294 L846 306" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<g fill="#c9d8ea"><rect x="900" y="134" width="130" height="12" rx="6"/><rect x="900" y="214" width="110" height="12" rx="6"/><rect x="900" y="374" width="120" height="12" rx="6"/><rect x="900" y="454" width="100" height="12" rx="6"/></g>
+<g font-size="13" font-weight="700"><text x="1062" y="145" fill="#45698f">Done</text><text x="1062" y="225" fill="#45698f">Done</text><text x="1062" y="385" fill="#45698f">Done</text><text x="1062" y="465" fill="#45698f">Done</text></g>
+<text x="900" y="305" font-size="14" font-weight="700" fill="#a34a3c">Ingestion failed</text>
+</g></svg>
