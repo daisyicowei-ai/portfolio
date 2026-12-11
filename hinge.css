@@ -106,7 +106,7 @@
 
 .hinge-hero-note {
   display: grid;
-  grid-template-columns: 20px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
   max-width: 700px;
   margin-top: 25px;
@@ -229,7 +229,7 @@
   top: 13px;
   left: 15px;
   color: #806797;
-  content: "✦";
+  content: "•";
 }
 
 .hinge-mechanics,
