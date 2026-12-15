@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="t"><title id="t">Diagram of two reporting platforms with mismatched structures merging into one Unified Client Reporting experience</title>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#c9d8ea"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#648db7"/></marker>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#45698f" flood-opacity="0.14"/></filter>
+</defs>
+<rect width="1200" height="640" fill="#eef4fb"/><rect width="1200" height="640" fill="url(#dots)"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif">
+<g font-size="15" font-weight="700" letter-spacing="1.5"><text x="70" y="78" fill="#66778a">TWO STRUCTURES</text><text x="580" y="78" fill="#45698f">ONE EXPERIENCE</text></g>
+
+<g transform="rotate(-4 235 210)">
+<rect x="70" y="120" width="330" height="180" rx="14" fill="#fff" stroke="#c9d8ea" stroke-width="2"/>
+<rect x="70" y="120" width="330" height="38" rx="14" fill="#dfe8f3"/><rect x="70" y="144" width="330" height="14" fill="#dfe8f3"/>
+<text x="90" y="145" font-size="14" font-weight="600" fill="#2e3948">Legacy platform</text>
+<g fill="#e8eef5"><rect x="86" y="174" width="80" height="12" rx="4"/><rect x="86" y="194" width="80" height="12" rx="4"/><rect x="86" y="214" width="80" height="12" rx="4"/><rect x="86" y="234" width="80" height="12" rx="4"/><rect x="86" y="254" width="80" height="12" rx="4"/></g>
+<g fill="#dfe8f3"><rect x="184" y="174" width="196" height="30" rx="6"/><rect x="184" y="214" width="150" height="10" rx="5"/><rect x="184" y="232" width="180" height="10" rx="5"/><rect x="184" y="250" width="120" height="10" rx="5"/></g>
+</g>
+<g transform="rotate(3 275 430)">
+<rect x="110" y="340" width="330" height="180" rx="14" fill="#fff" stroke="#c9d8ea" stroke-width="2"/>
+<text x="130" y="370" font-size="14" font-weight="600" fill="#2e3948">Newer platform</text>
+<g fill="#e8eef5"><rect x="130" y="386" width="62" height="22" rx="11"/><rect x="200" y="386" width="62" height="22" rx="11"/><rect x="270" y="386" width="62" height="22" rx="11"/><rect x="340" y="386" width="62" height="22" rx="11"/></g>
+<g fill="#dfe8f3"><rect x="130" y="424" width="130" height="70" rx="8"/><rect x="272" y="424" width="148" height="10" rx="5"/><rect x="272" y="442" width="110" height="10" rx="5"/><rect x="272" y="460" width="140" height="10" rx="5"/></g>
+</g>
+<g font-size="13" fill="#9a5a4f" font-weight="600">
+<rect x="290" y="300" width="190" height="34" rx="17" fill="#f6e6e3" stroke="#e5b9b1" stroke-width="1.5" stroke-dasharray="5 5"/><text x="385" y="322" text-anchor="middle">Different navigation</text></g>
+
+<g fill="none" stroke="#648db7" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round">
+<path d="M404 200 C470 200 480 300 520 318"/><path d="M444 440 C490 440 490 345 520 330"/></g>
+<path d="M522 324 L560 324" fill="none" stroke="#648db7" stroke-width="3" stroke-linecap="round" marker-end="url(#ar)"/>
+<circle cx="522" cy="324" r="8" fill="#45698f"/>
+
+<g filter="url(#sh)">
+<rect x="580" y="104" width="560" height="440" rx="20" fill="#fff" stroke="#c9d8ea" stroke-width="2"/>
+<path d="M580 124a20 20 0 0 1 20-20h520a20 20 0 0 1 20 20v34H580z" fill="#45698f"/>
+</g>
+<g fill="#c9daee"><circle cx="606" cy="131" r="5"/><circle cx="624" cy="131" r="5"/><circle cx="642" cy="131" r="5"/></g>
+<text x="860" y="137" fill="#fff" font-size="16" font-weight="700" text-anchor="middle">Unified Client Reporting</text>
+<path d="M582 158h158v384H600a18 18 0 0 1-18-18z" fill="#f3f7fc"/>
+<g font-size="14" font-weight="600">
+<text x="604" y="196" fill="#66778a">Catalog</text>
+<rect x="594" y="214" width="134" height="36" rx="9" fill="#45698f"/><text x="604" y="238" fill="#fff">My reports</text>
+<text x="604" y="280" fill="#66778a">Schedules</text>
+<text x="604" y="318" fill="#66778a">Templates</text></g>
+<text x="764" y="196" font-size="18" font-weight="700" fill="#2e3948">My reports</text>
+<rect x="1010" y="176" width="110" height="34" rx="9" fill="#45698f"/><text x="1065" y="198" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">+ New report</text>
+<g fill="#fff" stroke="#c9d8ea" stroke-width="2"><rect x="764" y="230" width="112" height="120" rx="12"/><rect x="886" y="230" width="112" height="120" rx="12"/><rect x="1008" y="230" width="112" height="120" rx="12"/></g>
+<g fill="#d9e5f2"><rect x="780" y="246" width="30" height="30" rx="8"/><rect x="902" y="246" width="30" height="30" rx="8"/><rect x="1024" y="246" width="30" height="30" rx="8"/></g>
+<g fill="#dfe8f3"><rect x="780" y="292" width="76" height="9" rx="4.5"/><rect x="780" y="310" width="54" height="8" rx="4"/><rect x="902" y="292" width="70" height="9" rx="4.5"/><rect x="902" y="310" width="60" height="8" rx="4"/><rect x="1024" y="292" width="80" height="9" rx="4.5"/><rect x="1024" y="310" width="48" height="8" rx="4"/></g>
+<g font-size="11" font-weight="700" fill="#45698f"><rect x="780" y="326" width="44" height="16" rx="8" fill="#e8f1fa"/><text x="802" y="338" text-anchor="middle">Run</text>
+<rect x="902" y="326" width="64" height="16" rx="8" fill="#e8f1fa"/><text x="934" y="338" text-anchor="middle">Weekly</text>
+<rect x="1024" y="326" width="56" height="16" rx="8" fill="#e8f1fa"/><text x="1052" y="338" text-anchor="middle">Daily</text></g>
+<line x1="764" y1="378" x2="1120" y2="378" stroke="#dfe8f3" stroke-width="2"/>
+<g fill="#dfe8f3"><rect x="764" y="400" width="200" height="10" rx="5"/><rect x="764" y="428" width="160" height="10" rx="5"/><rect x="764" y="456" width="220" height="10" rx="5"/><rect x="764" y="484" width="140" height="10" rx="5"/></g>
+<g fill="#648db7"><circle cx="1110" cy="405" r="5"/><circle cx="1110" cy="433" r="5"/><circle cx="1110" cy="461" r="5"/><circle cx="1110" cy="489" r="5"/></g>
+<text x="860" y="590" fill="#66778a" font-size="15" text-anchor="middle">One structure for building, scheduling and running reports</text>
+</g></svg>

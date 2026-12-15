@@ -940,6 +940,7 @@ a:focus-visible {
 .project-card {
   min-width: 0;
   overflow: hidden;
+  cursor: pointer;
   border-radius: 15px;
   transition: box-shadow 180ms ease, transform 180ms ease;
 }
@@ -994,8 +995,11 @@ a:focus-visible {
 }
 
 .project-meta {
+  flex-wrap: wrap;
   color: var(--purple);
-  font-size: 9px;
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  line-height: 1.4;
   text-transform: uppercase;
 }
 
@@ -1004,7 +1008,8 @@ a:focus-visible {
   border-radius: 5px;
   background: #e8f0f2;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 12px;
+  letter-spacing: 0;
   text-transform: none;
   white-space: nowrap;
 }
@@ -1028,16 +1033,21 @@ a:focus-visible {
   margin-top: auto;
   padding-top: 18px;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 12px;
+}
+
+.project-footer small {
+  font-size: inherit;
 }
 
 .project-footer a {
   color: var(--purple);
-  font-size: 10px;
+  font-size: 13px;
   white-space: nowrap;
 }
 
 .project-footer a:hover,
+.project-card:hover .project-footer a,
 .canvas-footer a:hover {
   text-decoration: underline;
 }
