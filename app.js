@@ -839,6 +839,21 @@ document.querySelectorAll("[data-open-project]").forEach((link) => {
   });
 });
 
+// Make the whole project tile clickable, not just its links.
+document.querySelectorAll(".project-card").forEach((card) => {
+  const primaryLink = card.querySelector(".project-footer a[href]") || card.querySelector("a[href]");
+  if (!primaryLink) return;
+  card.addEventListener("click", (event) => {
+    if (event.target.closest("a, button")) return;
+    if (state.didPan) {
+      state.didPan = false;
+      return;
+    }
+    if (window.getSelection && String(window.getSelection()).length) return;
+    primaryLink.click();
+  });
+});
+
 document.querySelector(".onboarding-close").addEventListener("click", endTour);
 
 document.querySelector("[data-action='start-exploring']").addEventListener("click", () => {
@@ -945,6 +960,7 @@ viewport.addEventListener("pointerdown", (event) => {
   if (state.canvasMode !== "pan") return;
   if (event.button !== 0 || event.target.closest("a, button, dialog")) return;
   state.pointer = { id: event.pointerId, x: event.clientX, y: event.clientY, startX: state.x, startY: state.y };
+  state.didPan = false;
   viewport.setPointerCapture(event.pointerId);
   viewport.classList.add("is-dragging");
   world.classList.add("is-panning");
@@ -955,6 +971,9 @@ viewport.addEventListener("pointermove", (event) => {
   state.view = "custom";
   state.x = state.pointer.startX + (event.clientX - state.pointer.x) / state.scale;
   state.y = state.pointer.startY + (event.clientY - state.pointer.y) / state.scale;
+  if (Math.abs(event.clientX - state.pointer.x) + Math.abs(event.clientY - state.pointer.y) > 5) {
+    state.didPan = true;
+  }
   updateTransform();
 });
 

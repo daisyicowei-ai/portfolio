@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="t"><title id="t">Scheduling as a staircase of steps, each decision setting up the next, compared with the old screen that showed every parameter at once</title>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#c9d8ea"/></pattern>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#45698f" flood-opacity="0.18"/></filter></defs>
+<rect width="1200" height="640" fill="#eef4fb"/><rect width="1200" height="640" fill="url(#dots)"/>
+<g font-family="Inter, Helvetica, Arial, sans-serif">
+<text x="70" y="78" font-size="15" font-weight="700" letter-spacing="1.5" fill="#45698f">ONE DECISION AT A TIME</text>
+<text x="70" y="110" font-size="20" font-weight="600" fill="#2e3948">Each step sets up the next</text>
+
+<path d="M170 502 L385 422 L600 342 L815 262 L1030 182" fill="none" stroke="#648db7" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<g fill="#fff" stroke="#c9d8ea" stroke-width="2">
+<rect x="70" y="450" width="200" height="104" rx="14"/><rect x="285" y="370" width="200" height="104" rx="14"/>
+<rect x="715" y="210" width="200" height="104" rx="14"/><rect x="930" y="130" width="200" height="104" rx="14"/></g>
+<rect x="500" y="282" width="200" height="120" rx="16" fill="#45698f" filter="url(#sh)"/>
+
+<g fill="#45698f"><circle cx="98" cy="478" r="13"/><circle cx="313" cy="398" r="13"/></g>
+<g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M92 478l4 4 7-8"/><path d="M307 398l4 4 7-8"/></g>
+<circle cx="528" cy="310" r="13" fill="#fff"/><text x="528" y="315" font-size="14" font-weight="700" fill="#45698f" text-anchor="middle">3</text>
+<g fill="#fff" stroke="#c9d8ea" stroke-width="2"><circle cx="743" cy="238" r="13"/><circle cx="958" cy="158" r="13"/></g>
+<g font-size="13" font-weight="700" fill="#66778a" text-anchor="middle"><text x="743" y="243">4</text><text x="958" y="163">5</text></g>
+
+<g font-size="16" font-weight="600" fill="#2e3948"><text x="120" y="484">Report</text><text x="335" y="404">Frequency</text><text x="765" y="244">Review</text><text x="980" y="164">Confirm</text></g>
+<text x="550" y="316" font-size="16" font-weight="700" fill="#fff">Delivery</text>
+<g font-size="13" fill="#66778a"><text x="90" y="526">Daily holdings</text><text x="305" y="446">Weekly · Monday</text></g>
+<g fill="#dfe8f3"><rect x="735" y="272" width="130" height="9" rx="4.5"/><rect x="735" y="288" width="90" height="9" rx="4.5"/><rect x="950" y="192" width="110" height="9" rx="4.5"/></g>
+<rect x="950" y="206" width="76" height="16" rx="8" fill="#e8f1fa"/>
+<g font-size="13" font-weight="600" text-anchor="middle"><rect x="520" y="340" width="74" height="32" rx="8" fill="#e8f1fa"/><text x="557" y="361" fill="#2e3948">Email</text>
+<rect x="602" y="340" width="82" height="32" rx="8" fill="none" stroke="#c9daee" stroke-width="1.5"/><text x="643" y="361" fill="#fff">Download</text></g>
+
+<rect x="770" y="380" width="360" height="200" rx="16" fill="#fff" fill-opacity="0.75" stroke="#c9d8ea" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="794" y="414" font-size="13" font-weight="700" letter-spacing="1.3" fill="#66778a">BEFORE</text>
+<text x="794" y="438" font-size="15" font-weight="600" fill="#2e3948">Every parameter at once</text>
+<g fill="#eef3f8" stroke="#dfe8f3" stroke-width="1.2">
+<rect x="794" y="454" width="74" height="20" rx="5"/><rect x="876" y="454" width="74" height="20" rx="5"/><rect x="958" y="454" width="74" height="20" rx="5"/><rect x="1040" y="454" width="66" height="20" rx="5"/>
+<rect x="794" y="480" width="74" height="20" rx="5"/><rect x="876" y="480" width="74" height="20" rx="5"/><rect x="958" y="480" width="74" height="20" rx="5"/><rect x="1040" y="480" width="66" height="20" rx="5"/>
+<rect x="794" y="506" width="74" height="20" rx="5"/><rect x="876" y="506" width="74" height="20" rx="5"/><rect x="958" y="506" width="74" height="20" rx="5"/><rect x="1040" y="506" width="66" height="20" rx="5"/></g>
+<text x="794" y="560" font-size="13" font-weight="600" fill="#9a5a4f">Abandoned schedules, repeat requests</text>
+</g></svg>
